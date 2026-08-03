@@ -1,0 +1,31 @@
+{
+  "name": "mbmaster",
+  "version": "0.1.0",
+  "private": true,
+  "author": "雷神汤汤饭",
+  "description": "MBMaster - 比 ModScan32 更强的桌面 Modbus 主站调试软件",
+  "license": "MIT",
+  "type": "module",
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "pack": "electron-builder --dir",
+    "dist": "npm run build && electron-builder",
+    "rebuild": "electron-rebuild -f -w serialport",
+    "test": "node --test test/"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-vite": "^2.3.0",
+    "electron-builder": "^25.1.0",
+    "vite": "^5.4.0",
+    "@electron/rebuild": "^3.7.0"
+  },
+  "dependencies": {
+    "modbus-serial": "^8.0.17",
+    "serialport": "^12.0.0",
+    "uplot": "^1.6.31"
+  }
+}

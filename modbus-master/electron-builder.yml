@@ -1,0 +1,40 @@
+appId: cn.lsttf.mbmaster
+productName: MBMaster
+copyright: Copyright © 2026 雷神汤汤饭
+publish: null
+
+directories:
+  output: dist
+  buildResources: resources
+
+files:
+  - out/**/*
+  - package.json
+  - node_modules/**/*
+  - "!**/*.map"
+  - "!scripts/**"
+
+# 原生模块（serialport）由 electron-rebuild 编译后随 node_modules 一起打包
+asar: true
+# .node 原生二进制必须放在 asar 之外才能被 require 加载
+asarUnpack:
+  - "**/*.node"
+
+win:
+  target:
+    - nsis
+    - portable
+  artifactName: MBMaster-${version}-${arch}.${ext}
+  publisherName: 雷神汤汤饭
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+
+portable:
+  artifactName: MBMaster-Portable-${version}-${arch}.${ext}
+
+releaseInfo:
+  releaseNotes: "MBMaster — 比 ModScan32 更强的桌面 Modbus 主站调试助手（作者：雷神汤汤饭）"

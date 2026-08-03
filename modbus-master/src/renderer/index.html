@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+  <title>MBMaster — Modbus 主站调试助手</title>
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/layout.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">MBMaster <span class="ver">v0.1</span> <span class="by">雷神汤汤饭</span></div>
+    <div class="actions">
+      <button id="btnConnCfg" class="btn">连接设置</button>
+      <button id="btnListPorts" class="btn">列串口</button>
+      <button id="btnConnect" class="btn btn-primary">连接</button>
+      <button id="btnDisconnect" class="btn">断开</button>
+    </div>
+    <div class="conn-state" id="connState">未连接</div>
+  </header>
+
+  <main class="layout">
+    <section class="panel grid-panel">
+      <div class="panel-title">数据监视（点位 / 解码）</div>
+      <div id="dataView" class="data-view"></div>
+    </section>
+    <section class="panel log-panel">
+      <div class="panel-title">日志 / 报文</div>
+      <pre id="logView" class="log-view"></pre>
+    </section>
+  </main>
+
+  <footer class="statusbar" id="statusbar">就绪</footer>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

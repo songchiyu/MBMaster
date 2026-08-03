@@ -1,0 +1,13 @@
+:root {
+  --bg: #0F1115;
+  --panel: #171A21;
+  --panel-2: #1E222B;
+  --border: #2A2F3A;
+  --text: #E6E9EF;
+  --muted: #8A91A0;
+  --accent: #3B82F6;
+  --accent-2: #22C55E;
+  --warn: #F59E0B;
+  --err: #EF4444;
+  --mono: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace;
+}

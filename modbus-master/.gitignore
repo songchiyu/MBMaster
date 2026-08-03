@@ -1,0 +1,18 @@
+# 依赖与构建产物（不要提交）
+node_modules/
+out/
+dist/
+release/
+
+# 本地用户工程数据（含现场点位/地址，属于个人隐私，不要提交）
+*.mbproj
+.mbproj
+
+# 日志 / 临时
+*.log
+npm-debug.log*
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
